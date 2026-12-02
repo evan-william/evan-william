@@ -20,8 +20,6 @@ Currently a **Systems Analyst Intern (PMTI)** at **Anteraja**, working on requir
 
 I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Surabaya and am currently based in Jakarta. Most of my experience is in web development, including client websites, booking systems, and payment workflows. I also work with machine-learning models and build applications around them.
 
-At Anteraja, I spend more time on what happens before implementation: understanding requirements, mapping out flows, and documenting how a system should behave. It gives me another perspective on the software I build in my own projects.
-
 **What keeps me building:**
 - Working through a problem until I understand what's causing it
 - Turning a model or script into an application someone can use
