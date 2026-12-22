@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Evan</h1>
+<h1 align="center">Hi, I'm Evan 👋</h1>
 
 <p align="center"><strong>Web apps · Backend systems · Applied machine learning</strong></p>
 <p align="center">Systems Analyst Intern at Anteraja · Informatics Engineering student · Jakarta, Indonesia</p>
