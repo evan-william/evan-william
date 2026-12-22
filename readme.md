@@ -23,7 +23,7 @@
 
 | Project | What it does |
 | --- | --- |
-| [Rokavanta](https://github.com/evan-william/rokavanta) | Play against a chess engine built from scratch in Go, or use it to analyze positions in En Croissant. |
+| [Rokavanta](https://github.com/evan-william/rokavanta) | a ~2225 elo chess engine built from scratch in Go, play against or use it to analyze positions. |
 
 ### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
 
