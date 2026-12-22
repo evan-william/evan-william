@@ -19,7 +19,9 @@
 
 ## Projects
 
-### ![Fun Projects](https://img.shields.io/badge/Side%20Projects-5A3A2E?style=flat-square)
+### ![Fun Projects](https://img.shields.io/badge/%F0%9F%8E%AE%20Fun%20Projects-5A3A2E?style=flat-square)
+
+Things I build out of curiosity, from game engines to experimental apps.
 
 | Project | What it does |
 | --- | --- |
