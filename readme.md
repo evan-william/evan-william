@@ -19,7 +19,7 @@
 
 ## Projects
 
-### ![Fun Projects](https://img.shields.io/badge/%F0%9F%8E%AE%20Fun%20Projects-5A3A2E?style=flat-square)
+### ![Fun Projects](https://img.shields.io/badge/Fun%20Projects-24364B?style=flat-square&logo=chessdotcom&logoColor=white)
 
 Things I build out of curiosity, from game engines to experimental apps.
 
