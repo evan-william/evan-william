@@ -19,6 +19,12 @@
 
 ## Projects
 
+### ![Game programming](https://img.shields.io/badge/Game%20programming-5A3A2E?style=flat-square&logo=chessdotcom&logoColor=white)
+
+| Project | What it does |
+| --- | --- |
+| [Rokavanta](https://github.com/evan-william/rokavanta) | Play against a chess engine built from scratch in Go, or use it to analyze positions in En Croissant. |
+
 ### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
 
 | Project | What it does |
