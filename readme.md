@@ -9,6 +9,14 @@
   <a href="mailto:evanwilliam303@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-24364B?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Go-24364B?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/JavaScript-24364B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+</p>
+
+---
+
 ## Projects
 
 ### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
@@ -20,7 +28,7 @@
 | [GitSage](https://github.com/evan-william/gitsage) | Review, stage, and commit changes from a local Git dashboard. |
 | [Gemini Job Search OS](https://github.com/evan-william/gemini-job-search) | Compare a CV with job listings and prepare for interviews. |
 
-### ![Web apps](https://img.shields.io/badge/Web%20apps-24364B?style=flat-square&logo=html5&logoColor=white)
+### ![Web apps](https://img.shields.io/badge/Web%20apps-443A63?style=flat-square&logo=html5&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
@@ -29,7 +37,7 @@
 | [HumanifyAI](https://github.com/evan-william/humanifyai) | Analyze writing patterns and try rule-based rewrites. |
 | [Explain-Back](https://github.com/evan-william/itb-stackit-web-proto) | Rehearse how your team explains code before a demo. |
 
-### ![Applied ML](https://img.shields.io/badge/Applied%20ML-24364B?style=flat-square&logo=scikitlearn&logoColor=white)
+### ![Applied ML](https://img.shields.io/badge/Applied%20ML-24554F?style=flat-square&logo=scikitlearn&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
@@ -39,7 +47,7 @@
 | [UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction) | Study small-business outcomes on an imbalanced competition dataset. |
 
 <details>
-<summary><strong>Repository index · 28 public repos</strong></summary>
+<summary><strong>Repository index</strong></summary>
 
 **More apps and case studies**
 
@@ -47,15 +55,17 @@
 
 **Coursework and practice**
 
-[college-project](https://github.com/evan-william/college-project) · [leetcode-vault](https://github.com/evan-william/leetcode-vault) · [neetcode-submissions](https://github.com/evan-william/neetcode-submissions) · [quantium-starter-repo](https://github.com/evan-william/quantium-starter-repo) · [quiz-ibikkg](https://github.com/evan-william/quiz-ibikkg)
+[college-project](https://github.com/evan-william/college-project) · [leetcode-vault](https://github.com/evan-william/leetcode-vault) · [neetcode-submissions](https://github.com/evan-william/neetcode-submissions)
 
 **Open-source forks and profile**
 
-[ATM-10](https://github.com/evan-william/ATM-10) · [first-contributions](https://github.com/evan-william/first-contributions) · [FTB-Teams](https://github.com/evan-william/FTB-Teams) · [thonny](https://github.com/evan-william/thonny) · [tldr](https://github.com/evan-william/tldr) · [evan-william](https://github.com/evan-william/evan-william)
+[ATM-10](https://github.com/evan-william/ATM-10) · [FTB-Teams](https://github.com/evan-william/FTB-Teams) · [thonny](https://github.com/evan-william/thonny) · [tldr](https://github.com/evan-william/tldr) · [evan-william](https://github.com/evan-william/evan-william)
 
 [Browse all public repositories](https://github.com/evan-william?tab=repositories)
 
 </details>
+
+---
 
 ## Work and contributions
 
