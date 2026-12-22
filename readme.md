@@ -24,7 +24,7 @@
 | Project | What it does |
 | --- | --- |
 | [Rokavanta](https://github.com/evan-william/rokavanta) | A ~2225 elo chess engine built from scratch in Go, play against or use it to analyze positions. |
-| [MC Siege](https://github.com/evan-william/mc-siege) | Command recruits and defend a Minecraft castle through 100 waves. |
+| [Siegehold](https://github.com/evan-william/siegehold) | Command recruits and defend a Minecraft castle through 100 waves. |
 
 ### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
 
