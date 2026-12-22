@@ -19,7 +19,7 @@
 
 ## Projects
 
-### ![Game programming](https://img.shields.io/badge/Game%20programming-5A3A2E?style=flat-square&logo=chessdotcom&logoColor=white)
+### ![Fun Projects](https://img.shields.io/badge/Side%20Projects-5A3A2E?style=flat-square)
 
 | Project | What it does |
 | --- | --- |
