@@ -1,34 +1,66 @@
-# Hi, I'm Evan 👋
+<h1 align="center">Hi, I'm Evan 👋</h1>
 
-📍 Jakarta, Indonesia | Informatics Engineering Student | Full-Stack / ML Engineer
+<p align="center"><strong>Web apps · Backend systems · Applied machine learning</strong></p>
+<p align="center">Systems Analyst Intern at Anteraja · Informatics Engineering student · Jakarta, Indonesia</p>
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![WordPress](https://img.shields.io/badge/-WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<p align="center">
+  <a href="https://evan-william.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/evanwilliam03/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:evanwilliam303@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-> I build web apps and backend services, and work on machine-learning projects alongside them.
+## Projects
 
-Currently a **Systems Analyst Intern (PMTI)** at **Anteraja**, working on requirements and system design for a payment integration platform.
+### 💻 Developer tools
 
-## About Me
+| Project | What it does |
+| --- | --- |
+| [CodePack-LZ](https://github.com/evan-william/codepack-lz) | Package a repo as readable context or a lossless archive. |
+| [Nexora](https://github.com/evan-william/nexora) | Work on local project folders in a Windows desktop app. |
+| [GitSage](https://github.com/evan-william/gitsage) | Review, stage, and commit changes from a local Git dashboard. |
+| [Gemini Job Search OS](https://github.com/evan-william/gemini-job-search) | Compare a CV with job listings and prepare for interviews. |
 
-I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Surabaya and am currently based in Jakarta. Most of my experience is in web development, including client websites, booking systems, and payment workflows. I also work with machine-learning models and build applications around them.
+### 🛠️ Web apps
 
-**What keeps me building:**
-- Working through a problem until I understand what's causing it
-- Turning a model or script into an application someone can use
-- Sharing what I learn through content and helping others with their projects
-- Trying something unfamiliar when a project calls for it
+| Project | What it does |
+| --- | --- |
+| [SnapBooth](https://github.com/evan-william/snapbooth) | Take photos, customize the strip, and export to JPG or PDF. |
+| [UniBox](https://github.com/evan-william/unibox) | Convert documents and spreadsheets in your browser. |
+| [HumanifyAI](https://github.com/evan-william/humanifyai) | Analyze writing patterns and try rule-based rewrites. |
+| [Explain-Back](https://github.com/evan-william/itb-stackit-web-proto) | Rehearse how your team explains code before a demo. |
 
-## Current Projects
+### 📊 Applied ML
 
-### Professional Work
+| Project | What it does |
+| --- | --- |
+| [MotionMate](https://github.com/evan-william/motionmate) | Home rehabilitation prototype using pose tracking. |
+| [Nusantara RainForecaster](https://github.com/evan-william/nusantara-rainforecaster) | Explore historical rainfall and run weather scenarios. |
+| [SPARC26](https://github.com/evan-william/sparc26-competition) | Model repeat purchases from motorcycle customer transactions. |
+| [UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction) | Study small-business outcomes on an imbalanced competition dataset. |
+
+<details>
+<summary><strong>📁 Repository index · 28 public repos across this profile</strong></summary>
+
+**More apps and case studies**
+
+[anteraja-capstone-evanwilliam](https://github.com/evan-william/anteraja-capstone-evanwilliam) · [expense-tracker-casestudy](https://github.com/evan-william/expense-tracker-casestudy) · [hawaAI](https://github.com/evan-william/hawaAI) · [PulihAI](https://github.com/evan-william/PulihAI) · [tmdb-5000-movie-recommender](https://github.com/evan-william/tmdb-5000-movie-recommender)
+
+**Coursework and practice**
+
+[college-project](https://github.com/evan-william/college-project) · [leetcode-vault](https://github.com/evan-william/leetcode-vault) · [neetcode-submissions](https://github.com/evan-william/neetcode-submissions) · [quantium-starter-repo](https://github.com/evan-william/quantium-starter-repo) · [quiz-ibikkg](https://github.com/evan-william/quiz-ibikkg)
+
+**Open-source forks and profile**
+
+[ATM-10](https://github.com/evan-william/ATM-10) · [first-contributions](https://github.com/evan-william/first-contributions) · [FTB-Teams](https://github.com/evan-william/FTB-Teams) · [thonny](https://github.com/evan-william/thonny) · [tldr](https://github.com/evan-william/tldr) · [evan-william](https://github.com/evan-william/evan-william)
+
+[Browse all public repositories](https://github.com/evan-william?tab=repositories)
+
+</details>
+
+## Work and contributions
+
+<details>
+<summary><strong>💼 Professional and client work</strong></summary>
 
 *Client projects and work I've contributed to as part of a team*
 
@@ -49,36 +81,28 @@ I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Suraba
 - **[Trinity Scholar](https://trinity.sophistec.global/)**: A platform for AP exam registration, payments, and administration.
 - **[HOSHŌ DIGITAL](https://hoshodigital.com/)**: A website redesign based on custom Figma mockups, translated into a multi-page WordPress site.
 
-**Machine Learning & AI**
+</details>
 
-- **Coming soon...**
-
-### Personal Projects
-
-**Web & Software Development**
-
-- **[SnapBooth](https://github.com/evan-william/snapbooth)**: A Streamlit photobooth with 9 layouts, 23 filters, and 12 sticker themes. It renders at 2× resolution and exports to PDF or JPEG, with processing handled in memory.
-- **[UniBox](https://github.com/evan-william/unibox)**: A Streamlit file converter for Word/PDF, Excel/CSV, and Markdown/HTML. Support for more media and image formats is planned.
-- **[CodePack-LZ](https://github.com/evan-william/codepack-lz)**: A Go CLI that packages repositories into Markdown for AI tools or lossless `.codepack.txt` archives. It includes token estimates, secret scanning, split output, and hash checks when restoring files.
-
-**Machine Learning & AI**
-
-- **[Gemini Job Search OS](https://github.com/evan-william/gemini-job-search)**: A local-first job-search tool that compares a CV with public job listings, ranks matches, identifies gaps in supporting experience, and helps with interview preparation.
-- **[MotionMate](https://github.com/evan-william/motionmate)**: A home-rehabilitation project using Flask and MediaPipe Pose to work with movement data. Built for **NVC 2026 (New Venture Competition), Universitas Pelita Harapan**
-- **[Nusantara RainForecaster](https://github.com/evan-william/nusantara-rainforecaster)**: An Indonesian rainfall-prediction project using Gradient Boosting and Random Forest models trained on ten years of weather data.
-- **[HumanifyAI](https://github.com/evan-william/humanifyai)**: A FastAPI tool for analyzing and rewriting text, with a focus on making AI-generated drafts read more naturally.
-- **[SPARC26 Competition](https://github.com/evan-william/sparc26-competition)**: A repeat-purchase prediction project for SPARC National Competition 2026. It uses LightGBM and XGBoost on more than 300,000 motorcycle customer transactions to help prioritize sales follow-ups.
-- **[UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction)**: An MSME business-success classifier for **IN-FEST 2026 Data Science Competition**. Built with scikit-learn on a 250-row imbalanced dataset, using a 75/25 split, stratified cross-validation, and feature-importance analysis.
-- **[Nexora](https://github.com/evan-william/nexora)**: A Gemini desktop workspace for Windows that works inside local project folders. It supports inspecting and editing files, running tests, and generating images through sandboxed tools.
-
-### Open Source Contributions
+<details>
+<summary><strong>🌍 Open-source contributions</strong></summary>
 
 - **[All The Mods 10](https://github.com/AllTheMods/ATM-10/pull/3888)**: Worked on Bahasa Indonesia localization for the modpack, including the `id_id` folder structure and technical questlines. The translations preserve SNBT syntax and Minecraft formatting codes.
 - **[FTB Teams](https://github.com/FTBTeam/FTB-Teams)**: Translated UI text, team-management menus, and in-game messages into Bahasa Indonesia.
 - **[tldr-pages](https://github.com/tldr-pages/tldr/pulls?q=is%3Aopen+is%3Apr)**: Contributing Indonesian command-line documentation, with short explanations and examples of how to use each tool.
 - **[Thonny IDE](https://github.com/thonny/thonny/releases/tag/v5.0.0b1)**: Worked on Bahasa Indonesia (`id_ID`) localization, using **Babel** for string extraction and **POEditor** to manage and synchronize translations.
 
-## Tech Stack
+</details>
+
+<details>
+<summary><strong>🏆 Recognition and achievements</strong></summary>
+
+- **NASA Space Apps Challenge 2025**: The **DD Walk** project was selected as one of 1,290+ Global Nominees from more than 11,500 submissions worldwide, representing Surabaya, Indonesia.
+- **Competition Wins**: Awards and placements in coding, data science, and non-coding competitions ([View all honors](https://www.linkedin.com/in/evanwilliam03/details/honors/)).
+
+</details>
+
+<details>
+<summary><strong>🧰 Tech stack and systems analysis</strong></summary>
 
 ### Primary Skills
 
@@ -141,7 +165,20 @@ I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Suraba
 
 Requirements analysis, ERDs, user flows, UI mockups, and acceptance criteria. I also help clarify API behavior and document what teams need to consider before implementation.
 
-## Focus Areas
+</details>
+
+<details>
+<summary><strong>👤 About me, focus areas, and philosophy</strong></summary>
+
+I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Surabaya and am currently based in Jakarta. Most of my experience is in web development, including client websites, booking systems, and payment workflows. I also work with machine-learning models and build applications around them.
+
+**What keeps me building:**
+- Working through a problem until I understand what's causing it
+- Turning a model or script into an application someone can use
+- Sharing what I learn through content and helping others with their projects
+- Trying something unfamiliar when a project calls for it
+
+### Focus areas
 
 - **Machine Learning Pipelines**: Preparing data, training models, and comparing results with scikit-learn and gradient boosting.
 - **Generative AI & Computer Vision**: Working with pose detection, image processing, and applications that use language models.
@@ -149,12 +186,7 @@ Requirements analysis, ERDs, user flows, UI mockups, and acceptance criteria. I 
 - **Full-Stack Web Development**: Building the frontend and backend parts of a web application and connecting them.
 - **Systems Analysis**: Turning business requirements into specifications that a development team can work from.
 
-## Recognition & Achievements
-
-- **NASA Space Apps Challenge 2025**: The **DD Walk** project was selected as one of 1,290+ Global Nominees from more than 11,500 submissions worldwide, representing Surabaya, Indonesia.
-- **Competition Wins**: Awards and placements in coding, data science, and non-coding competitions ([View all honors](https://www.linkedin.com/in/evanwilliam03/details/honors/)).
-
-## What I'm Currently Up To
+### What I'm currently up to
 
 - **Systems Analysis at Anteraja**: Working on bayarAja requirements, user flows, data models, and integration documentation.
 - **Full-Stack & Backend Systems**: Building web applications and APIs, including personal projects with Python, FastAPI, and Go.
@@ -162,26 +194,10 @@ Requirements analysis, ERDs, user flows, UI mockups, and acceptance criteria. I 
 - **Tech Content**: Applying what I learned from content production at Sophistec Studio to how I explain and present my work.
 - **Always Learning**: Spending more time on system design, backend development, and evaluating how well a model works.
 
-## Philosophy
+### Philosophy
 
 > "AI can create code, but human creativity, perspective, and critical thinking are what turn it into meaningful solutions."
 
 I believe in the synergy between human ingenuity and artificial intelligence. While AI tools can accelerate development, it's our unique human perspective that transforms code into solutions that truly matter.
 
-## 📫 Let's Connect
-
-I'm open to software engineering internships and freelance web or backend projects. If you'd like to discuss a project or ask about something I've built, you can reach me here:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evanwilliam03/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:evanwilliam303@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/evan-william)
-
----
-
-<div align="center">
-
-**More about me and my work: [evan-william.vercel.app](https://evan-william.vercel.app/)** 🚀
-
-![Profile Views](https://komarev.com/ghpvc/?username=evan-william&color=blueviolet&style=flat-square)
-
-</div>
+</details>
