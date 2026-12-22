@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Evan 👋</h1>
+<h1 align="center">Hi, I'm Evan</h1>
 
 <p align="center"><strong>Web apps · Backend systems · Applied machine learning</strong></p>
 <p align="center">Systems Analyst Intern at Anteraja · Informatics Engineering student · Jakarta, Indonesia</p>
@@ -11,7 +11,7 @@
 
 ## Projects
 
-### 💻 Developer tools
+### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
@@ -20,7 +20,7 @@
 | [GitSage](https://github.com/evan-william/gitsage) | Review, stage, and commit changes from a local Git dashboard. |
 | [Gemini Job Search OS](https://github.com/evan-william/gemini-job-search) | Compare a CV with job listings and prepare for interviews. |
 
-### 🛠️ Web apps
+### ![Web apps](https://img.shields.io/badge/Web%20apps-24364B?style=flat-square&logo=html5&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
@@ -29,7 +29,7 @@
 | [HumanifyAI](https://github.com/evan-william/humanifyai) | Analyze writing patterns and try rule-based rewrites. |
 | [Explain-Back](https://github.com/evan-william/itb-stackit-web-proto) | Rehearse how your team explains code before a demo. |
 
-### 📊 Applied ML
+### ![Applied ML](https://img.shields.io/badge/Applied%20ML-24364B?style=flat-square&logo=scikitlearn&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
@@ -39,7 +39,7 @@
 | [UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction) | Study small-business outcomes on an imbalanced competition dataset. |
 
 <details>
-<summary><strong>📁 Repository index · 28 public repos across this profile</strong></summary>
+<summary><strong>Repository index · 28 public repos</strong></summary>
 
 **More apps and case studies**
 
@@ -60,7 +60,7 @@
 ## Work and contributions
 
 <details>
-<summary><strong>💼 Professional and client work</strong></summary>
+<summary><strong>Professional and client work</strong></summary>
 
 *Client projects and work I've contributed to as part of a team*
 
@@ -84,7 +84,7 @@
 </details>
 
 <details>
-<summary><strong>🌍 Open-source contributions</strong></summary>
+<summary><strong>Open-source contributions</strong></summary>
 
 - **[All The Mods 10](https://github.com/AllTheMods/ATM-10/pull/3888)**: Worked on Bahasa Indonesia localization for the modpack, including the `id_id` folder structure and technical questlines. The translations preserve SNBT syntax and Minecraft formatting codes.
 - **[FTB Teams](https://github.com/FTBTeam/FTB-Teams)**: Translated UI text, team-management menus, and in-game messages into Bahasa Indonesia.
@@ -94,7 +94,7 @@
 </details>
 
 <details>
-<summary><strong>🏆 Recognition and achievements</strong></summary>
+<summary><strong>Recognition and achievements</strong></summary>
 
 - **NASA Space Apps Challenge 2025**: The **DD Walk** project was selected as one of 1,290+ Global Nominees from more than 11,500 submissions worldwide, representing Surabaya, Indonesia.
 - **Competition Wins**: Awards and placements in coding, data science, and non-coding competitions ([View all honors](https://www.linkedin.com/in/evanwilliam03/details/honors/)).
@@ -102,7 +102,7 @@
 </details>
 
 <details>
-<summary><strong>🧰 Tech stack and systems analysis</strong></summary>
+<summary><strong>Tech stack and systems analysis</strong></summary>
 
 ### Primary Skills
 
@@ -168,7 +168,7 @@ Requirements analysis, ERDs, user flows, UI mockups, and acceptance criteria. I 
 </details>
 
 <details>
-<summary><strong>👤 About me, focus areas, and philosophy</strong></summary>
+<summary><strong>About me, focus areas, and philosophy</strong></summary>
 
 I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Surabaya and am currently based in Jakarta. Most of my experience is in web development, including client websites, booking systems, and payment workflows. I also work with machine-learning models and build applications around them.
 
