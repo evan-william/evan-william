@@ -21,8 +21,6 @@
 
 ### ![Fun Projects](https://img.shields.io/badge/Fun%20Projects-24364B?style=flat-square&logo=chessdotcom&logoColor=white)
 
-Things I build out of curiosity, from game engines to experimental apps.
-
 | Project | What it does |
 | --- | --- |
 | [Rokavanta](https://github.com/evan-william/rokavanta) | Play against a chess engine built from scratch in Go, or use it to analyze positions in En Croissant. |
