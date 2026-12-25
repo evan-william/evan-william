@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Evan 👋</h1>
 
 <p align="center"><strong>Web apps · Backend systems · Applied machine learning</strong></p>
@@ -42,27 +43,23 @@
 | [SnapBooth](https://github.com/evan-william/snapbooth) | Take photos, customize the strip, and export to JPG or PDF. |
 | [UniBox](https://github.com/evan-william/unibox) | Convert documents and spreadsheets in your browser. |
 | [HumanifyAI](https://github.com/evan-william/humanifyai) | Analyze writing patterns and try rule-based rewrites. |
-| [Explain-Back](https://github.com/evan-william/itb-stackit-web-proto) | Rehearse how your team explains code before a demo. |
 
 ### ![Applied ML](https://img.shields.io/badge/Applied%20ML-24554F?style=flat-square&logo=scikitlearn&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
-| [MotionMate](https://github.com/evan-william/motionmate) | Home rehabilitation prototype using pose tracking. |
 | [Nusantara RainForecaster](https://github.com/evan-william/nusantara-rainforecaster) | Explore historical rainfall and run weather scenarios. |
-| [SPARC26](https://github.com/evan-william/sparc26-competition) | Model repeat purchases from motorcycle customer transactions. |
-| [UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction) | Study small-business outcomes on an imbalanced competition dataset. |
 
 <details>
 <summary><strong>Repository index</strong></summary>
 
-**More apps and case studies**
+**Competition projects**
 
-[anteraja-capstone-evanwilliam](https://github.com/evan-william/anteraja-capstone-evanwilliam) · [expense-tracker-casestudy](https://github.com/evan-william/expense-tracker-casestudy) · [hawaAI](https://github.com/evan-william/hawaAI) · [PulihAI](https://github.com/evan-william/PulihAI) · [tmdb-5000-movie-recommender](https://github.com/evan-william/tmdb-5000-movie-recommender)
+[MotionMate](https://github.com/evan-william/motionmate) · [PulihAI](https://github.com/evan-william/PulihAI) · [hawaAI](https://github.com/evan-william/hawaAI) · [UMKM Success Prediction](https://github.com/evan-william/umkm-success-prediction) · [SPARC26](https://github.com/evan-william/sparc26-competition) · [Explain-Back](https://github.com/evan-william/itb-stackit-web-proto)
 
-**Coursework and practice**
+**Coding practice**
 
-[college-project](https://github.com/evan-william/college-project) · [leetcode-vault](https://github.com/evan-william/leetcode-vault) · [neetcode-submissions](https://github.com/evan-william/neetcode-submissions)
+[leetcode-vault](https://github.com/evan-william/leetcode-vault) · [neetcode-submissions](https://github.com/evan-william/neetcode-submissions)
 
 **Open-source forks and profile**
 
@@ -83,7 +80,7 @@
 
 **System Analysis & Integration**
 
-- **bayarAja**: Anteraja payment integration platform intended to serve multiple business entities. 
+- **bayarAja**: Anteraja payment integration platform intended to serve multiple business entities.
 
 **Web & Software Development**
 
