@@ -1,34 +1,63 @@
+
 <h1 align="center">Evan William</h1>
 
-<p align="center">I build developer tools and web apps. At Anteraja, I work on requirements and integrations for payment systems.</p>
-<p align="center">Systems Analyst Intern · Jakarta, Indonesia</p>
+<p align="center"><strong>Web apps · Backend systems · Applied machine learning</strong></p>
+<p align="center">Systems Analyst Intern at Anteraja · Informatics Engineering student · Jakarta, Indonesia</p>
 
 <p align="center">
   <a href="https://evan-william.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/evanwilliam03/"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/evanwilliam03/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:evanwilliam303@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-24364B?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Go-24364B?style=flat-square&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/JavaScript-24364B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+</p>
+
+---
+
 ## Projects
+
+### ![Fun Projects](https://img.shields.io/badge/Fun%20Projects-24364B?style=flat-square&logo=chessdotcom&logoColor=white)
 
 | Project | What it does |
 | --- | --- |
-| [Rokavanta](https://github.com/evan-william/rokavanta) | A chess engine I wrote from scratch in Go. Play against it or use it to analyze positions. |
-| [CodePack-LZ](https://github.com/evan-william/codepack-lz) | Packages a codebase as readable context or as a lossless archive. |
-| [Nexora](https://github.com/evan-william/nexora) | A Windows desktop workspace for coding agents and local projects. |
-| [SnapBooth](https://github.com/evan-william/snapbooth) | A browser photo booth with customizable strips and JPG or PDF export. |
-| [Nusantara RainForecaster](https://github.com/evan-william/nusantara-rainforecaster) | A tool for exploring historical rainfall and running weather scenarios in Indonesia. |
+| [Rokavanta](https://github.com/evan-william/rokavanta) | A chess engine built from scratch in Go, rated around 2225 Elo. Play against it or analyze a position. |
+| [Siegehold](https://github.com/evan-william/siegehold) | Lead recruits and defend a Minecraft castle through 100 waves. |
 
-## Agent skills
+### ![Developer tools](https://img.shields.io/badge/Developer%20tools-24364B?style=flat-square&logo=git&logoColor=white)
 
-[**Not Another UI Skill**](https://github.com/evan-william/not-another-ui-skill) · 26 playbooks for coding agents, with a searchable library of 226 pages from first-party product sites. Covers UI design, implementation, and review.
+| Project | What it does |
+| --- | --- |
+| [CodePack-LZ](https://github.com/evan-william/codepack-lz) | Package a codebase as readable context for an agent or as a lossless archive. |
+| [Nexora](https://github.com/evan-william/nexora) | Run coding agents from a Windows desktop workspace for local projects. |
+| [GitSage](https://github.com/evan-william/gitsage) | Review, stage, and commit changes from a local Git dashboard. |
+| [Gemini Job Search OS](https://github.com/evan-william/gemini-job-search) | Match a CV against job listings and use the results to prepare for interviews. |
+
+### ![Web apps](https://img.shields.io/badge/Web%20apps-443A63?style=flat-square&logo=html5&logoColor=white)
+
+| Project | What it does |
+| --- | --- |
+| [SnapBooth](https://github.com/evan-william/snapbooth) | Take photos in your browser, customize the strip, and export it as JPG or PDF. |
+| [UniBox](https://github.com/evan-william/unibox) | Convert documents and spreadsheets in your browser. |
+| [HumanifyAI](https://github.com/evan-william/humanifyai) | Analyze writing patterns and try rule-based rewrites. |
+
+### ![Applied ML](https://img.shields.io/badge/Applied%20ML-24554F?style=flat-square&logo=scikitlearn&logoColor=white)
+
+| Project | What it does |
+| --- | --- |
+| [Nusantara RainForecaster](https://github.com/evan-william/nusantara-rainforecaster) | Explore historical rainfall in Indonesia and run weather scenarios. |
+
+### ![Agent skills](https://img.shields.io/badge/Agent%20skills-24364B?style=flat-square&logo=githubcopilot&logoColor=white)
+
+| Project | What it does |
+| --- | --- |
+| [Not Another UI Skill](https://github.com/evan-william/not-another-ui-skill) | 26 playbooks for coding agents, with UI references from 226 pages. |
 
 <details>
-<summary><strong>More projects and repositories</strong></summary>
-
-**Developer tools** · [GitSage](https://github.com/evan-william/gitsage), [Gemini Job Search OS](https://github.com/evan-william/gemini-job-search)
-
-**Web apps and games** · [UniBox](https://github.com/evan-william/unibox), [HumanifyAI](https://github.com/evan-william/humanifyai), [Siegehold](https://github.com/evan-william/siegehold)
+<summary><strong>Repository index</strong></summary>
 
 **Competition projects**
 
@@ -45,6 +74,8 @@
 [Browse all public repositories](https://github.com/evan-william?tab=repositories)
 
 </details>
+
+---
 
 ## Work and contributions
 
@@ -157,8 +188,36 @@ Requirements analysis, ERDs, user flows, UI mockups, and acceptance criteria. I 
 </details>
 
 <details>
-<summary><strong>Background and interests</strong></summary>
+<summary><strong>About me, focus areas, and philosophy</strong></summary>
 
-I study Informatics Engineering at Universitas Katolik Widya Mandala Surabaya. My client work has included web development, bookings, and payments. Outside work, I build tools for local development and applications that put ML models in front of users.
+I'm studying Informatics Engineering at Universitas Katolik Widya Mandala Surabaya and am currently based in Jakarta. Most of my experience is in web development, including client websites, booking systems, and payment workflows. I also work with machine-learning models and build applications around them.
+
+**What keeps me building:**
+- Working through a problem until I understand what's causing it
+- Turning a model or script into an application someone can use
+- Sharing what I learn through content and helping others with their projects
+- Trying something unfamiliar when a project calls for it
+
+### Focus areas
+
+- **Machine Learning Pipelines**: Preparing data, training models, and comparing results with scikit-learn and gradient boosting.
+- **Generative AI & Computer Vision**: Working with pose detection, image processing, and applications that use language models.
+- **Backend & System Architecture**: Designing APIs and database schemas, and working through how services should interact.
+- **Full-Stack Web Development**: Building the frontend and backend parts of a web application and connecting them.
+- **Systems Analysis**: Turning business requirements into specifications that a development team can work from.
+
+### What I'm currently up to
+
+- **Systems Analysis at Anteraja**: Working on bayarAja requirements, user flows, data models, and integration documentation.
+- **Full-Stack & Backend Systems**: Building web applications and APIs, including personal projects with Python, FastAPI, and Go.
+- **Applied AI & ML**: Working on prediction models and local tools that use language models.
+- **Tech Content**: Applying what I learned from content production at Sophistec Studio to how I explain and present my work.
+- **Always Learning**: Spending more time on system design, backend development, and evaluating how well a model works.
+
+### Philosophy
+
+> "AI can create code, but human creativity, perspective, and critical thinking are what turn it into meaningful solutions."
+
+I believe in the synergy between human ingenuity and artificial intelligence. While AI tools can accelerate development, it's our unique human perspective that transforms code into solutions that truly matter.
 
 </details>
